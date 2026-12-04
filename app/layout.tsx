@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import Navbar from './components/Navbar';
+import AuthProtection from './components/AuthProtection';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -21,46 +22,12 @@ export default function RootLayout({
           Saltar al contenido principal
         </a>
 
-        {/* Encabezado accesible con navegación */}
-        <header className="layout-header" role="banner">
-          <div className="layout-nav-container">
-            <Link href="/" className="logo-area" aria-label="Finanzas Claras - Inicio">
-              <div className="logo-icono" aria-hidden="true">
-                FC
-              </div>
-              <div>
-                <span className="logo-titulo">Finanzas Claras</span>
-                <span className="badge-modo-local" style={{ marginLeft: '0.5rem' }}>
-                  Modo Local Demostración
-                </span>
-              </div>
-            </Link>
+        {/* Encabezado accesible con navegación y estado de sesión */}
+        <Navbar />
 
-            <nav aria-label="Navegación principal" role="navigation">
-              <ul className="nav-links">
-                <li>
-                  <Link href="/" className="nav-enlace">
-                    Mi mes
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/importar" className="nav-enlace">
-                    Importar movimientos
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/compartir" className="nav-enlace">
-                    Compartir mi mes
-                  </Link>
-                </li>
-              </ul>
-            </nav>
-          </div>
-        </header>
-
-        {/* Contenedor principal de la aplicación */}
+        {/* Contenedor principal protegido por autenticación */}
         <main id="contenido-principal" className="contenido-pagina" role="main">
-          {children}
+          <AuthProtection>{children}</AuthProtection>
         </main>
 
         {/* Pie de página con leyenda legal obligatoria y principios éticos */}
