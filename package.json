@@ -1,0 +1,28 @@
+{
+  "name": "finanzas-claras",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplicación web de control de finanzas personales con diagnóstico claro y oportuno.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.2.5",
+    "pdf-lib": "^1.17.1",
+    "pdf-parse": "^1.1.1",
+    "pdf2json": "^4.1.1",
+    "pdfjs-dist": "^2.16.105",
+    "pdfkit": "^0.21.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.5.3"
+  }
+}
