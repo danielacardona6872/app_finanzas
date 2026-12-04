@@ -594,11 +594,11 @@ export default function ImportarPage() {
                   alignItems: 'center',
                   gap: '0.65rem',
                   padding: '0.85rem 1.15rem',
-                  backgroundColor: '#ecfdf5',
-                  border: '1px solid #86efac',
+                  backgroundColor: 'var(--color-exito-fondo)',
+                  border: '1px solid var(--color-exito-borde)',
                   borderRadius: 'var(--radio-md)',
-                  color: '#14532d',
-                  fontSize: '0.95rem',
+                  color: 'var(--color-exito-texto)',
+                  fontSize: '0.98rem',
                 }}
                 role="status"
               >
@@ -621,11 +621,11 @@ export default function ImportarPage() {
                   alignItems: 'flex-start',
                   gap: '0.65rem',
                   padding: '0.85rem 1.15rem',
-                  backgroundColor: '#fef2f2',
-                  border: '1px solid #fca5a5',
+                  backgroundColor: 'var(--color-error-fondo)',
+                  border: '1px solid var(--color-error-borde)',
                   borderRadius: 'var(--radio-md)',
-                  color: '#991b1b',
-                  fontSize: '0.92rem',
+                  color: 'var(--color-error-texto)',
+                  fontSize: '0.95rem',
                 }}
                 role="alert"
               >
@@ -640,13 +640,13 @@ export default function ImportarPage() {
           </div>
 
           {/* GRUPO 1: «POR REVISAR» (solo los pendientes de categorización) */}
-          <div className="tarjeta" style={{ marginBottom: '1.5rem', borderLeft: '4px solid #d97706' }}>
+          <div className="tarjeta" style={{ marginBottom: '1.5rem', borderLeft: '4px solid var(--color-alerta-solido)' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem', flexWrap: 'wrap', gap: '0.5rem' }}>
               <div>
-                <h2 style={{ fontSize: '1.2rem', fontWeight: 700, color: '#78350f' }}>
+                <h2 style={{ fontSize: '1.25rem', fontWeight: 700, color: 'var(--color-alerta-texto)' }}>
                   Por revisar ({porRevisar.length})
                 </h2>
-                <p style={{ fontSize: '0.88rem', color: 'var(--color-texto-mutado)' }}>
+                <p style={{ fontSize: '0.9rem', color: 'var(--color-texto-mutado)' }}>
                   {porRevisar.length > 0
                     ? 'Movimientos que no coincidieron con una regla automática. Selecciona a qué categoría pertenecen:'
                     : '¡Todo listo! No queda ningún movimiento pendiente por clasificar.'}
@@ -661,10 +661,10 @@ export default function ImportarPage() {
               <div
                 style={{
                   padding: '1rem',
-                  backgroundColor: '#f0fdf4',
+                  backgroundColor: 'var(--color-exito-fondo)',
                   borderRadius: 'var(--radio-md)',
-                  fontSize: '0.92rem',
-                  color: '#166534',
+                  fontSize: '0.95rem',
+                  color: 'var(--color-exito-texto)',
                 }}
               >
                 Todos los movimientos están categorizados y listos para guardar.
@@ -679,8 +679,8 @@ export default function ImportarPage() {
                       justifyContent: 'space-between',
                       alignItems: 'center',
                       padding: '0.75rem 1rem',
-                      backgroundColor: '#fffbeb',
-                      border: '1px solid #fde68a',
+                      backgroundColor: 'var(--color-alerta-fondo)',
+                      border: '1px solid var(--color-alerta-borde)',
                       borderRadius: 'var(--radio-md)',
                       flexWrap: 'wrap',
                       gap: '0.75rem',
@@ -689,19 +689,20 @@ export default function ImportarPage() {
                     <div style={{ flex: '1 1 280px' }}>
                       <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                         <span className="id-tag">{mov.id}</span>
-                        <span style={{ fontSize: '0.8rem', color: 'var(--color-texto-mutado)' }}>
+                        <span style={{ fontSize: '0.85rem', color: 'var(--color-texto-mutado)' }}>
                           {mov.fecha}
                         </span>
                       </div>
-                      <div style={{ fontWeight: 600, fontSize: '0.95rem', marginTop: '0.2rem' }}>
+                      <div style={{ fontWeight: 600, fontSize: '1rem', marginTop: '0.2rem' }}>
                         {mov.descripcion}
                       </div>
                       <div
                         style={{
-                          fontSize: '0.9rem',
+                          fontSize: '0.95rem',
                           fontWeight: 700,
-                          color: mov.tipo === 'INGRESO' ? '#047857' : 'inherit',
+                          color: mov.tipo === 'INGRESO' ? 'var(--cat-ahorro)' : 'inherit',
                           marginTop: '0.15rem',
+                          fontFamily: 'var(--fuente-cursiva)',
                         }}
                       >
                         {mov.tipo === 'INGRESO' ? '+' : '-'} {formatearMoneda(mov.monto)}
@@ -719,7 +720,7 @@ export default function ImportarPage() {
                         onChange={(e) => handleAsignarCategoria(mov.id, e.target.value)}
                         style={{
                           fontWeight: 600,
-                          borderColor: '#d97706',
+                          borderColor: 'var(--color-alerta-borde)',
                           backgroundColor: '#ffffff',
                           padding: '0.45rem 0.65rem',
                         }}
@@ -802,7 +803,7 @@ export default function ImportarPage() {
                         </td>
                         <td style={{ fontSize: '0.85rem' }}>{m.fecha}</td>
                         <td style={{ fontWeight: 500 }}>{m.descripcion}</td>
-                        <td style={{ textAlign: 'right', fontWeight: 700, color: m.tipo === 'INGRESO' ? '#047857' : 'inherit' }}>
+                        <td style={{ textAlign: 'right', fontWeight: 700, color: m.tipo === 'INGRESO' ? 'var(--cat-ahorro)' : 'inherit', fontFamily: 'var(--fuente-cursiva)', fontSize: '1.15rem' }}>
                           {m.tipo === 'INGRESO' ? '+' : '-'} {formatearMoneda(m.monto)}
                         </td>
                         <td>

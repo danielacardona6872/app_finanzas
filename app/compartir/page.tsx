@@ -287,8 +287,8 @@ export default function CompartirPage() {
                   borderRadius: '18px',
                   padding: '1.5rem 1.4rem',
                   color: '#ffffff',
-                  background: 'linear-gradient(160deg, #0f766e 0%, #0d9488 55%, #14b8a6 100%)',
-                  boxShadow: '0 10px 25px rgba(15, 118, 110, 0.35)',
+                  background: 'linear-gradient(160deg, #5a9187 0%, #6fa89e 55%, #8ec4b9 100%)',
+                  boxShadow: '0 10px 25px rgba(90, 145, 135, 0.25)',
                 }}
               >
                 <div style={{ fontSize: '0.8rem', fontWeight: 700, letterSpacing: '0.08em', opacity: 0.9 }}>

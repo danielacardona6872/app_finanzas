@@ -303,37 +303,39 @@ export default function MiMesPage() {
           {/* TARJETAS DE RESUMEN (KPIS: Ingresos, Gastos, Saldo Libre) */}
           <div className="grid-resumen" role="region" aria-label="Indicadores clave de resumen del mes">
             {/* Total Ingresos */}
-            <div className="tarjeta" style={{ borderTop: '4px solid #10b981' }}>
+            <div className="tarjeta" style={{ borderTop: '4px solid var(--cat-ahorro)' }}>
               <div className="tarjeta-subtitulo">Total Ingresos del Mes</div>
               <div
                 style={{
-                  fontSize: '1.85rem',
-                  fontWeight: 800,
-                  color: '#047857',
+                  fontSize: '1.95rem',
+                  fontWeight: 700,
+                  color: 'var(--cat-ahorro)',
                   marginTop: '0.25rem',
+                  fontFamily: 'var(--fuente-cursiva)',
                 }}
               >
                 {formatearMoneda(diagnostico?.totales.ingresos || 0)}
               </div>
-              <div style={{ fontSize: '0.85rem', color: 'var(--color-texto-mutado)', marginTop: '0.35rem' }}>
+              <div style={{ fontSize: '0.88rem', color: 'var(--color-texto-mutado)', marginTop: '0.35rem' }}>
                 Entradas registradas en el período
               </div>
             </div>
 
             {/* Total Gastos */}
-            <div className="tarjeta" style={{ borderTop: '4px solid #64748b' }}>
+            <div className="tarjeta" style={{ borderTop: '4px solid var(--color-borde-fuerte)' }}>
               <div className="tarjeta-subtitulo">Total Gastos del Mes</div>
               <div
                 style={{
-                  fontSize: '1.85rem',
-                  fontWeight: 800,
+                  fontSize: '1.95rem',
+                  fontWeight: 700,
                   color: 'var(--color-texto-primario)',
                   marginTop: '0.25rem',
+                  fontFamily: 'var(--fuente-cursiva)',
                 }}
               >
                 {formatearMoneda(diagnostico?.totales.gastos || 0)}
               </div>
-              <div style={{ fontSize: '0.85rem', color: 'var(--color-texto-mutado)', marginTop: '0.35rem' }}>
+              <div style={{ fontSize: '0.88rem', color: 'var(--color-texto-mutado)', marginTop: '0.35rem' }}>
                 Esenciales + Disfrute + Ahorro + Imprevistos
               </div>
             </div>
@@ -343,24 +345,25 @@ export default function MiMesPage() {
               className="tarjeta"
               style={{
                 borderTop: `4px solid ${
-                  (diagnostico?.totales.saldoLibre || 0) >= 0 ? '#0d9488' : '#ef4444'
+                  (diagnostico?.totales.saldoLibre || 0) >= 0 ? 'var(--color-primario)' : 'var(--color-error-solido)'
                 }`,
                 backgroundColor:
-                  (diagnostico?.totales.saldoLibre || 0) < 0 ? '#fef2f2' : 'var(--color-superficie)',
+                  (diagnostico?.totales.saldoLibre || 0) < 0 ? 'var(--color-error-fondo)' : 'var(--color-superficie)',
               }}
             >
               <div className="tarjeta-subtitulo">Saldo Libre Disponible</div>
               <div
                 style={{
-                  fontSize: '1.85rem',
-                  fontWeight: 800,
-                  color: (diagnostico?.totales.saldoLibre || 0) >= 0 ? '#0f766e' : '#b91c1c',
+                  fontSize: '1.95rem',
+                  fontWeight: 700,
+                  color: (diagnostico?.totales.saldoLibre || 0) >= 0 ? 'var(--color-primario-texto)' : 'var(--color-error-texto)',
                   marginTop: '0.25rem',
+                  fontFamily: 'var(--fuente-cursiva)',
                 }}
               >
                 {formatearMoneda(diagnostico?.totales.saldoLibre || 0)}
               </div>
-              <div style={{ fontSize: '0.85rem', color: 'var(--color-texto-mutado)', marginTop: '0.35rem' }}>
+              <div style={{ fontSize: '0.88rem', color: 'var(--color-texto-mutado)', marginTop: '0.35rem' }}>
                 {(diagnostico?.totales.saldoLibre || 0) >= 0
                   ? 'Margen disponible al cierre'
                   : 'Déficit del mes (gastos superan ingresos)'}
@@ -387,13 +390,13 @@ export default function MiMesPage() {
                   padding: '1rem',
                   backgroundColor: 'var(--cat-esenciales-bg)',
                   borderRadius: 'var(--radio-md)',
-                  border: '1px solid #bfdbfe',
+                  border: '1px solid var(--color-info-borde)',
                 }}
               >
-                <div style={{ fontWeight: 700, color: 'var(--cat-esenciales)', fontSize: '0.95rem' }}>
+                <div style={{ fontWeight: 700, color: 'var(--cat-esenciales)', fontSize: '1rem', fontFamily: 'var(--fuente-cursiva)' }}>
                   Esenciales
                 </div>
-                <div style={{ fontSize: '1.45rem', fontWeight: 800, margin: '0.25rem 0' }}>
+                <div style={{ fontSize: '1.5rem', fontWeight: 700, margin: '0.25rem 0', fontFamily: 'var(--fuente-cursiva)' }}>
                   {formatearMoneda(diagnostico?.totales.esenciales || 0)}
                 </div>
                 <div style={{ fontSize: '0.85rem', color: 'var(--color-texto-secundario)' }}>
@@ -409,13 +412,13 @@ export default function MiMesPage() {
                   padding: '1rem',
                   backgroundColor: 'var(--cat-disfrute-bg)',
                   borderRadius: 'var(--radio-md)',
-                  border: '1px solid #ddd6fe',
+                  border: '1px solid #e5d7f7',
                 }}
               >
-                <div style={{ fontWeight: 700, color: 'var(--cat-disfrute)', fontSize: '0.95rem' }}>
+                <div style={{ fontWeight: 700, color: 'var(--cat-disfrute)', fontSize: '1rem', fontFamily: 'var(--fuente-cursiva)' }}>
                   Disfrute y bienestar
                 </div>
-                <div style={{ fontSize: '1.45rem', fontWeight: 800, margin: '0.25rem 0' }}>
+                <div style={{ fontSize: '1.5rem', fontWeight: 700, margin: '0.25rem 0', fontFamily: 'var(--fuente-cursiva)' }}>
                   {formatearMoneda(diagnostico?.totales.disfrute || 0)}
                 </div>
                 <div style={{ fontSize: '0.85rem', color: 'var(--color-texto-secundario)' }}>
@@ -431,13 +434,13 @@ export default function MiMesPage() {
                   padding: '1rem',
                   backgroundColor: 'var(--cat-ahorro-bg)',
                   borderRadius: 'var(--radio-md)',
-                  border: '1px solid #a7f3d0',
+                  border: '1px solid var(--color-exito-borde)',
                 }}
               >
-                <div style={{ fontWeight: 700, color: 'var(--cat-ahorro)', fontSize: '0.95rem' }}>
+                <div style={{ fontWeight: 700, color: 'var(--cat-ahorro)', fontSize: '1rem', fontFamily: 'var(--fuente-cursiva)' }}>
                   Ahorro e Inversión Total
                 </div>
-                <div style={{ fontSize: '1.45rem', fontWeight: 800, margin: '0.25rem 0' }}>
+                <div style={{ fontSize: '1.5rem', fontWeight: 700, margin: '0.25rem 0', fontFamily: 'var(--fuente-cursiva)' }}>
                   {formatearMoneda(diagnostico?.totales.ahorroInversion || 0)}
                 </div>
                 <div style={{ fontSize: '0.85rem', color: 'var(--color-texto-secundario)' }}>
@@ -447,10 +450,10 @@ export default function MiMesPage() {
                 </div>
                 <div
                   style={{
-                    fontSize: '0.78rem',
-                    color: '#065f46',
+                    fontSize: '0.82rem',
+                    color: 'var(--color-primario-texto)',
                     marginTop: '0.35rem',
-                    borderTop: '1px dashed #6ee7b7',
+                    borderTop: '1px dashed var(--color-exito-borde)',
                     paddingTop: '0.3rem',
                   }}
                 >
@@ -465,13 +468,13 @@ export default function MiMesPage() {
                   padding: '1rem',
                   backgroundColor: 'var(--cat-imprevistos-bg)',
                   borderRadius: 'var(--radio-md)',
-                  border: '1px solid #fde68a',
+                  border: '1px solid var(--color-alerta-borde)',
                 }}
               >
-                <div style={{ fontWeight: 700, color: 'var(--cat-imprevistos)', fontSize: '0.95rem' }}>
+                <div style={{ fontWeight: 700, color: 'var(--cat-imprevistos)', fontSize: '1rem', fontFamily: 'var(--fuente-cursiva)' }}>
                   Imprevistos
                 </div>
-                <div style={{ fontSize: '1.45rem', fontWeight: 800, margin: '0.25rem 0' }}>
+                <div style={{ fontSize: '1.5rem', fontWeight: 700, margin: '0.25rem 0', fontFamily: 'var(--fuente-cursiva)' }}>
                   {formatearMoneda(diagnostico?.totales.imprevistos || 0)}
                 </div>
                 <div style={{ fontSize: '0.85rem', color: 'var(--color-texto-secundario)' }}>
@@ -520,10 +523,10 @@ export default function MiMesPage() {
                       )}%`,
                       backgroundColor:
                         (diagnostico?.colchon.mesesCobertura || 0) >= 3
-                          ? '#059669'
+                          ? 'var(--cat-ahorro)'
                           : (diagnostico?.colchon.mesesCobertura || 0) >= 1
-                          ? '#0d9488'
-                          : '#14b8a6',
+                          ? 'var(--color-primario)'
+                          : '#9ec9be',
                     }}
                   />
                 </div>
@@ -549,26 +552,26 @@ export default function MiMesPage() {
                   backgroundColor: 'var(--color-fondo)',
                   borderRadius: 'var(--radio-md)',
                   marginBottom: '1rem',
-                  fontSize: '0.9rem',
+                  fontSize: '0.95rem',
                 }}
               >
                 Monto acumulado histórico en colchón:{' '}
-                <strong>{formatearMoneda(diagnostico?.colchon.montoAcumulado || 0)}</strong>
+                <strong style={{ fontFamily: 'var(--fuente-cursiva)', fontSize: '1.15rem' }}>{formatearMoneda(diagnostico?.colchon.montoAcumulado || 0)}</strong>
               </div>
 
               {/* Texto empático sin juzgar */}
               <div
                 style={{
-                  backgroundColor: '#ecfdf5',
-                  border: '1px solid #a7f3d0',
+                  backgroundColor: 'var(--color-exito-fondo)',
+                  border: '1px solid var(--color-exito-borde)',
                   borderRadius: 'var(--radio-md)',
                   padding: '0.85rem 1rem',
-                  fontSize: '0.92rem',
+                  fontSize: '0.95rem',
                   lineHeight: 1.45,
-                  color: '#065f46',
+                  color: 'var(--color-exito-texto)',
                 }}
               >
-                <div style={{ fontWeight: 700, marginBottom: '0.25rem' }}>
+                <div style={{ fontWeight: 700, marginBottom: '0.25rem', fontFamily: 'var(--fuente-cursiva)', fontSize: '1.05rem' }}>
                   {diagnostico?.colchon.comunicacion.titulo}
                 </div>
                 <p>{diagnostico?.colchon.comunicacion.mensaje}</p>
@@ -589,7 +592,7 @@ export default function MiMesPage() {
               <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem', margin: '1rem 0' }}>
                 {/* Esenciales */}
                 <div>
-                  <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.85rem' }}>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.88rem' }}>
                     <span>Esenciales (básicos y deudas)</span>
                     <strong>
                       {diagnostico?.porcentajes.esenciales !== null
@@ -604,7 +607,7 @@ export default function MiMesPage() {
                       style={{
                         width: `${Math.min(diagnostico?.porcentajes.esenciales || 0, 100)}%`,
                         backgroundColor:
-                          (diagnostico?.porcentajes.esenciales || 0) > 50 ? '#f59e0b' : '#2563eb',
+                          (diagnostico?.porcentajes.esenciales || 0) > 50 ? 'var(--color-alerta-solido)' : 'var(--cat-esenciales)',
                       }}
                     />
                   </div>
@@ -612,7 +615,7 @@ export default function MiMesPage() {
 
                 {/* Disfrute */}
                 <div>
-                  <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.85rem' }}>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.88rem' }}>
                     <span>Disfrute y bienestar</span>
                     <strong>
                       {diagnostico?.porcentajes.disfrute !== null
@@ -627,7 +630,7 @@ export default function MiMesPage() {
                       style={{
                         width: `${Math.min(diagnostico?.porcentajes.disfrute || 0, 100)}%`,
                         backgroundColor:
-                          (diagnostico?.porcentajes.disfrute || 0) > 30 ? '#f59e0b' : '#7c3aed',
+                          (diagnostico?.porcentajes.disfrute || 0) > 30 ? 'var(--color-alerta-solido)' : 'var(--cat-disfrute)',
                       }}
                     />
                   </div>
@@ -635,7 +638,7 @@ export default function MiMesPage() {
 
                 {/* Ahorro */}
                 <div>
-                  <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.85rem' }}>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.88rem' }}>
                     <span>Ahorro e Inversión Total</span>
                     <strong>
                       {diagnostico?.porcentajes.ahorroInversion !== null
@@ -649,7 +652,7 @@ export default function MiMesPage() {
                       className="barra-progreso-segmento"
                       style={{
                         width: `${Math.min(diagnostico?.porcentajes.ahorroInversion || 0, 100)}%`,
-                        backgroundColor: '#059669',
+                        backgroundColor: 'var(--cat-ahorro)',
                       }}
                     />
                   </div>
@@ -768,8 +771,8 @@ export default function MiMesPage() {
                             {mov.subcategoria || '—'}
                           </span>
                         </td>
-                        <td data-label="Monto" style={{ textAlign: 'right', fontWeight: 700 }}>
-                          <span style={{ color: mov.tipo === 'INGRESO' ? '#047857' : 'inherit' }}>
+                        <td data-label="Monto" style={{ textAlign: 'right', fontWeight: 700, fontFamily: 'var(--fuente-cursiva)', fontSize: '1.15rem' }}>
+                          <span style={{ color: mov.tipo === 'INGRESO' ? 'var(--cat-ahorro)' : 'inherit' }}>
                             {mov.tipo === 'INGRESO' ? '+' : '-'} {formatearMoneda(mov.monto)}
                           </span>
                         </td>

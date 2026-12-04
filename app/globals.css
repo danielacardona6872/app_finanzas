@@ -1,68 +1,72 @@
 /* ==========================================================================
    Finanzas Claras - Hoja de Estilos Globales
-   Accesibilidad WCAG AA, diseño limpio, empático y responsivo.
+   Gama de colores Pastel, tipografía cursiva legible y accesible (WCAG AA).
    ========================================================================== */
 
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Itim&display=swap');
+
 :root {
-  /* Paleta cromática accesible */
-  --color-fondo: #f8fafc;
+  /* Paleta cromática pastel accesible y armónica */
+  --color-fondo: #fcf9f5;
   --color-superficie: #ffffff;
-  --color-superficie-hover: #f1f5f9;
-  --color-borde: #cbd5e1;
-  --color-borde-fuerte: #94a3b8;
+  --color-superficie-hover: #f7f1ea;
+  --color-borde: #eadfce;
+  --color-borde-fuerte: #d3c3b0;
   
-  --color-texto-primario: #0f172a;
-  --color-texto-secundario: #334155;
-  --color-texto-mutado: #64748b;
+  --color-texto-primario: #3e332a;
+  --color-texto-secundario: #64554b;
+  --color-texto-mutado: #918277;
   --color-texto-blanco: #ffffff;
   
-  /* Marca: Verde Esmeralda Cálido / Sabiduría */
-  --color-primario: #0d9488;
-  --color-primario-oscuro: #0f766e;
-  --color-primario-claro: #ccfbf1;
-  --color-primario-texto: #115e59;
+  /* Marca: Pastel Menta / Salvia Cálido */
+  --color-primario: #6fa89e;
+  --color-primario-oscuro: #5a9187;
+  --color-primario-claro: #e8f4f1;
+  --color-primario-texto: #2a6157;
   
-  /* Estados y Semáforos */
-  --color-exito-fondo: #ecfdf5;
-  --color-exito-borde: #86efac;
-  --color-exito-texto: #14532d;
-  --color-exito-solido: #16a34a;
+  /* Estados y Semáforos Pastel */
+  --color-exito-fondo: #edf7f2;
+  --color-exito-borde: #bce7d4;
+  --color-exito-texto: #216043;
+  --color-exito-solido: #6dbba0;
 
-  --color-alerta-fondo: #fffbeb;
-  --color-alerta-borde: #fde68a;
-  --color-alerta-texto: #78350f;
-  --color-alerta-solido: #d97706;
+  --color-alerta-fondo: #fdf5ea;
+  --color-alerta-borde: #fbe0bd;
+  --color-alerta-texto: #7d4d1d;
+  --color-alerta-solido: #e5a467;
 
-  --color-error-fondo: #fef2f2;
-  --color-error-borde: #fca5a5;
-  --color-error-texto: #7f1d1d;
-  --color-error-solido: #dc2626;
+  --color-error-fondo: #fdf0f0;
+  --color-error-borde: #fac6c6;
+  --color-error-texto: #873636;
+  --color-error-solido: #d97474;
 
-  --color-info-fondo: #eff6ff;
-  --color-info-borde: #bfdbfe;
-  --color-info-texto: #1e3a8a;
-  --color-info-solido: #2563eb;
+  --color-info-fondo: #eff5fb;
+  --color-info-borde: #c8dcf0;
+  --color-info-texto: #2d4f7c;
+  --color-info-solido: #769ecb;
 
-  /* Colores de categorías */
-  --cat-esenciales: #2563eb;
-  --cat-esenciales-bg: #eff6ff;
-  --cat-ahorro: #059669;
-  --cat-ahorro-bg: #ecfdf5;
-  --cat-disfrute: #7c3aed;
-  --cat-disfrute-bg: #f5f3ff;
-  --cat-imprevistos: #d97706;
-  --cat-imprevistos-bg: #fffbeb;
+  /* Colores de categorías Pastel */
+  --cat-esenciales: #4d7cb4;
+  --cat-esenciales-bg: #ecf3fc;
+  --cat-ahorro: #438c6f;
+  --cat-ahorro-bg: #ebf6f1;
+  --cat-disfrute: #896ab3;
+  --cat-disfrute-bg: #f5eefc;
+  --cat-imprevistos: #b66d3a;
+  --cat-imprevistos-bg: #fdf2ea;
 
-  /* Tipografía y Espaciado */
-  --fuente-base: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  --radio-sm: 6px;
-  --radio-md: 10px;
-  --radio-lg: 14px;
+  /* Tipografía Cursiva y Legible */
+  --fuente-base: 'Itim', 'Caveat', 'Segoe Print', cursive, sans-serif;
+  --fuente-cursiva: 'Caveat', 'Itim', 'Segoe Script', cursive, sans-serif;
+
+  --radio-sm: 8px;
+  --radio-md: 12px;
+  --radio-lg: 16px;
   --radio-full: 9999px;
   
-  --sombra-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
-  --sombra-md: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
-  --sombra-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.04);
+  --sombra-sm: 0 1px 3px 0 rgba(90, 75, 60, 0.06);
+  --sombra-md: 0 4px 8px -1px rgba(90, 75, 60, 0.08), 0 2px 4px -2px rgba(90, 75, 60, 0.04);
+  --sombra-lg: 0 10px 18px -3px rgba(90, 75, 60, 0.1), 0 4px 6px -4px rgba(90, 75, 60, 0.05);
 
   --max-ancho-contenedor: 1200px;
 }
@@ -76,8 +80,8 @@
 
 html {
   font-family: var(--fuente-base);
-  font-size: 16px;
-  line-height: 1.5;
+  font-size: 17px;
+  line-height: 1.55;
   background-color: var(--color-fondo);
   color: var(--color-texto-primario);
   -webkit-font-smoothing: antialiased;
@@ -89,9 +93,18 @@ body {
   flex-direction: column;
 }
 
+h1, h2, h3, h4, h5, h6,
+.logo-titulo,
+.tarjeta-titulo,
+.colchon-numero,
+.btn {
+  font-family: var(--fuente-cursiva);
+  letter-spacing: 0.01em;
+}
+
 /* Enfoque accesible para navegación por teclado (WCAG AA) */
 :focus-visible {
-  outline: 3px solid #0d9488;
+  outline: 3px solid var(--color-primario);
   outline-offset: 2px;
 }
 
@@ -140,7 +153,7 @@ body {
 .layout-nav-container {
   max-width: var(--max-ancho-contenedor);
   margin: 0 auto;
-  padding: 0.85rem 1.25rem;
+  padding: 0.75rem 1.25rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -157,35 +170,34 @@ body {
 }
 
 .logo-icono {
-  width: 2.25rem;
-  height: 2.25rem;
-  background: linear-gradient(135deg, #0d9488, #0f766e);
+  width: 2.35rem;
+  height: 2.35rem;
+  background: linear-gradient(135deg, #7baea6, #5a9187);
   color: #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
   border-radius: var(--radio-md);
-  font-weight: 800;
-  font-size: 1.2rem;
+  font-weight: 700;
+  font-size: 1.35rem;
   box-shadow: var(--sombra-sm);
 }
 
 .logo-titulo {
-  font-size: 1.25rem;
+  font-size: 1.45rem;
   font-weight: 700;
-  letter-spacing: -0.02em;
   color: var(--color-texto-primario);
 }
 
 .badge-modo-local {
   display: inline-block;
-  font-size: 0.75rem;
+  font-size: 0.78rem;
   font-weight: 600;
-  padding: 0.2rem 0.55rem;
+  padding: 0.2rem 0.6rem;
   border-radius: var(--radio-full);
   background-color: var(--color-primario-claro);
   color: var(--color-primario-texto);
-  border: 1px solid #99f6e4;
+  border: 1px solid var(--color-primario);
 }
 
 .nav-links {
@@ -199,10 +211,11 @@ body {
   text-decoration: none;
   color: var(--color-texto-secundario);
   font-weight: 600;
-  font-size: 0.95rem;
-  padding: 0.5rem 0.9rem;
+  font-size: 1.05rem;
+  padding: 0.45rem 0.9rem;
   border-radius: var(--radio-md);
   transition: all 0.15s ease-in-out;
+  font-family: var(--fuente-cursiva);
 }
 
 .nav-enlace:hover {
@@ -217,18 +230,18 @@ body {
 
 /* Área de Contenido Principal */
 .contenido-pagina {
-  flex: 1;
   max-width: var(--max-ancho-contenedor);
   width: 100%;
   margin: 0 auto;
-  padding: 1.75rem 1.25rem 3rem 1.25rem;
+  padding: 2rem 1.25rem 3rem 1.25rem;
+  flex: 1;
 }
 
 /* Pie de Página */
 .layout-footer {
   background-color: var(--color-superficie);
   border-top: 1px solid var(--color-borde);
-  padding: 2rem 1.25rem;
+  padding: 1.75rem 1.25rem;
   margin-top: auto;
 }
 
@@ -237,67 +250,62 @@ body {
   margin: 0 auto;
   display: flex;
   flex-direction: column;
-  gap: 1.25rem;
-}
-
-.aviso-legal-destacado {
-  background-color: var(--color-info-fondo);
-  border: 1px solid var(--color-info-borde);
-  color: var(--color-info-texto);
-  padding: 0.85rem 1.25rem;
-  border-radius: var(--radio-md);
-  font-size: 0.95rem;
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  font-weight: 500;
-}
-
-.aviso-legal-destacado strong {
-  font-weight: 700;
-}
-
-.footer-secundario {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
   gap: 1rem;
-  font-size: 0.85rem;
+  text-align: center;
+  font-size: 0.95rem;
   color: var(--color-texto-mutado);
 }
 
-/* Componentes Comunes: Tarjetas y Paneles */
+.aviso-legal-destacado {
+  background-color: var(--color-fondo);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-md);
+  padding: 0.85rem 1rem;
+  font-size: 1.05rem;
+  color: var(--color-texto-secundario);
+  line-height: 1.45;
+  font-family: var(--fuente-cursiva);
+}
+
+.footer-creditos {
+  font-size: 0.85rem;
+}
+
+/* Componentes Comunes */
+
+/* Tarjetas */
 .tarjeta {
   background-color: var(--color-superficie);
   border: 1px solid var(--color-borde);
   border-radius: var(--radio-lg);
   padding: 1.5rem;
   box-shadow: var(--sombra-sm);
-  transition: box-shadow 0.2s ease;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
 .tarjeta-destacada {
-  border-left: 5px solid var(--color-primario);
+  border-color: var(--color-primario);
+  box-shadow: var(--sombra-md);
 }
 
 .tarjeta-header {
   display: flex;
   justify-content: space-between;
-  align-items: center;
-  margin-bottom: 1rem;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
   flex-wrap: wrap;
-  gap: 0.5rem;
 }
 
 .tarjeta-titulo {
-  font-size: 1.2rem;
+  font-size: 1.35rem;
   font-weight: 700;
   color: var(--color-texto-primario);
+  line-height: 1.25;
 }
 
 .tarjeta-subtitulo {
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   color: var(--color-texto-mutado);
   margin-top: 0.25rem;
 }
@@ -329,14 +337,14 @@ body {
   justify-content: center;
   gap: 0.5rem;
   font-weight: 600;
-  font-size: 0.95rem;
-  padding: 0.65rem 1.25rem;
+  font-size: 1.05rem;
+  padding: 0.65rem 1.35rem;
   border-radius: var(--radio-md);
   border: 1px solid transparent;
   cursor: pointer;
   transition: all 0.15s ease-in-out;
   text-decoration: none;
-  font-family: inherit;
+  font-family: var(--fuente-cursiva);
   line-height: 1.3;
 }
 
@@ -361,30 +369,29 @@ body {
 }
 
 .btn-peligro {
-  background-color: #fee2e2;
-  color: #991b1b;
-  border-color: #fca5a5;
+  background-color: var(--color-error-fondo);
+  color: var(--color-error-texto);
+  border-color: var(--color-error-borde);
 }
 
 .btn-peligro:hover:not(:disabled) {
-  background-color: #fecaca;
-  color: #7f1d1d;
+  background-color: #fae1e1;
 }
 
 .btn:disabled {
-  opacity: 0.5;
+  opacity: 0.55;
   cursor: not-allowed;
-  filter: grayscale(40%);
+  filter: grayscale(30%);
 }
 
 .btn-sm {
-  padding: 0.35rem 0.75rem;
-  font-size: 0.85rem;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.95rem;
 }
 
 .btn-lg {
-  padding: 0.85rem 1.75rem;
-  font-size: 1.05rem;
+  padding: 0.85rem 1.85rem;
+  font-size: 1.2rem;
 }
 
 /* Formularios y Campos */
@@ -397,13 +404,15 @@ body {
 
 .campo-etiqueta {
   font-weight: 600;
-  font-size: 0.95rem;
-  color: var(--color-texto-secundario);
+  font-size: 1rem;
+  color: var(--color-texto-primario);
+  font-family: var(--fuente-cursiva);
 }
 
 .campo-ayuda {
-  font-size: 0.85rem;
+  font-size: 0.88rem;
   color: var(--color-texto-mutado);
+  line-height: 1.4;
 }
 
 .campo-control,
@@ -411,12 +420,12 @@ body {
 .campo-textarea {
   width: 100%;
   padding: 0.65rem 0.85rem;
-  border: 1px solid var(--color-borde-fuerte);
-  border-radius: var(--radio-md);
   font-family: inherit;
   font-size: 0.95rem;
   color: var(--color-texto-primario);
   background-color: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-md);
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
@@ -424,13 +433,13 @@ body {
 .campo-select:focus,
 .campo-textarea:focus {
   border-color: var(--color-primario);
-  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.15);
+  box-shadow: 0 0 0 3px rgba(111, 168, 158, 0.25);
   outline: none;
 }
 
 .campo-textarea {
-  font-family: 'Consolas', 'Menlo', 'Courier New', monospace;
-  font-size: 0.9rem;
+  font-family: inherit;
+  font-size: 0.95rem;
   resize: vertical;
   min-height: 140px;
 }
@@ -443,12 +452,12 @@ body {
   display: flex;
   gap: 0.85rem;
   align-items: flex-start;
-  font-size: 0.95rem;
-  line-height: 1.45;
+  font-size: 0.98rem;
+  line-height: 1.5;
 }
 
 .alerta-icono {
-  font-size: 1.25rem;
+  font-size: 1.35rem;
   flex-shrink: 0;
   margin-top: 0.1rem;
 }
@@ -459,13 +468,15 @@ body {
 
 .alerta-titulo {
   font-weight: 700;
+  font-family: var(--fuente-cursiva);
+  font-size: 1.1rem;
   margin-bottom: 0.25rem;
 }
 
 .alerta-privacidad {
-  background-color: #ecfdf5;
-  border: 1px solid #a7f3d0;
-  color: #065f46;
+  background-color: var(--color-exito-fondo);
+  border: 1px solid var(--color-exito-borde);
+  color: var(--color-exito-texto);
 }
 
 .alerta-info {
@@ -499,14 +510,16 @@ body {
 .tabla-accesible {
   width: 100%;
   border-collapse: collapse;
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   text-align: left;
 }
 
 .tabla-accesible th {
-  background-color: #f1f5f9;
+  background-color: var(--color-fondo);
   color: var(--color-texto-secundario);
   font-weight: 700;
+  font-family: var(--fuente-cursiva);
+  font-size: 1.05rem;
   padding: 0.75rem 1rem;
   border-bottom: 1px solid var(--color-borde);
   white-space: nowrap;
@@ -524,15 +537,15 @@ body {
 }
 
 .tabla-accesible tr:hover td {
-  background-color: #f8fafc;
+  background-color: var(--color-superficie-hover);
 }
 
 .tabla-accesible tr.fila-pendiente td {
-  background-color: #fffbeb;
+  background-color: var(--color-alerta-fondo);
 }
 
 .tabla-accesible tr.fila-resaltada td {
-  background-color: #fef08a !important;
+  background-color: #fef9c3 !important;
   transition: background-color 0.3s ease;
 }
 
@@ -543,11 +556,12 @@ body {
   gap: 0.3rem;
   padding: 0.25rem 0.65rem;
   border-radius: var(--radio-full);
-  font-size: 0.8rem;
+  font-size: 0.85rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.03em;
   white-space: nowrap;
+  font-family: var(--fuente-cursiva);
 }
 
 .badge-exito {
@@ -569,43 +583,43 @@ body {
 }
 
 .badge-neutro {
-  background-color: #f1f5f9;
-  color: #475569;
-  border: 1px solid #cbd5e1;
+  background-color: var(--color-fondo);
+  color: var(--color-texto-secundario);
+  border: 1px solid var(--color-borde);
 }
 
-/* Categoría Badges */
+/* Categoría Badges Pastel */
 .badge-cat-esenciales {
   background-color: var(--cat-esenciales-bg);
   color: var(--cat-esenciales);
-  border: 1px solid #bfdbfe;
+  border: 1px solid var(--color-info-borde);
 }
 
 .badge-cat-ahorro {
   background-color: var(--cat-ahorro-bg);
   color: var(--cat-ahorro);
-  border: 1px solid #a7f3d0;
+  border: 1px solid var(--color-exito-borde);
 }
 
 .badge-cat-disfrute {
   background-color: var(--cat-disfrute-bg);
   color: var(--cat-disfrute);
-  border: 1px solid #ddd6fe;
+  border: 1px solid #e5d7f7;
 }
 
 .badge-cat-imprevistos {
   background-color: var(--cat-imprevistos-bg);
   color: var(--cat-imprevistos);
-  border: 1px solid #fde68a;
+  border: 1px solid var(--color-alerta-borde);
 }
 
 .badge-cat-ingreso {
-  background-color: #ecfdf5;
-  color: #047857;
-  border: 1px solid #6ee7b7;
+  background-color: var(--color-exito-fondo);
+  color: var(--color-exito-texto);
+  border: 1px solid var(--color-exito-borde);
 }
 
-/* Semáforos de Integridad (4 Controles) */
+/* Semáforos de Integridad Pastel */
 .semaforo-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -643,40 +657,41 @@ body {
 
 .semaforo-titulo {
   font-weight: 700;
-  font-size: 0.95rem;
+  font-size: 1.05rem;
+  font-family: var(--fuente-cursiva);
 }
 
 .semaforo-cuerpo {
-  font-size: 0.85rem;
-  line-height: 1.35;
+  font-size: 0.92rem;
+  line-height: 1.4;
 }
 
-/* Trazabilidad: Botones de IDs */
+/* Identificadores interactivos (ID Tags) */
 .id-tag {
   display: inline-block;
-  background-color: #e2e8f0;
-  color: #1e293b;
+  background-color: var(--color-fondo);
+  color: var(--color-texto-primario);
   font-family: monospace;
-  font-size: 0.78rem;
-  padding: 0.15rem 0.45rem;
+  font-size: 0.85rem;
+  padding: 0.15rem 0.5rem;
   border-radius: var(--radio-sm);
   margin: 0.15rem 0.2rem;
   cursor: pointer;
-  border: 1px solid #cbd5e1;
+  border: 1px solid var(--color-borde);
   text-decoration: none;
 }
 
 .id-tag:hover {
-  background-color: #0d9488;
+  background-color: var(--color-primario);
   color: #ffffff;
-  border-color: #0f766e;
+  border-color: var(--color-primario-oscuro);
 }
 
-/* Barra de progreso visual */
+/* Barras de progreso pastel */
 .barra-progreso-contenedor {
   width: 100%;
   height: 12px;
-  background-color: #e2e8f0;
+  background-color: var(--color-superficie-hover);
   border-radius: var(--radio-full);
   overflow: hidden;
   margin: 0.5rem 0;
@@ -688,7 +703,7 @@ body {
   transition: width 0.3s ease;
 }
 
-/* Tarjeta del Colchón */
+/* Colchón de Tranquilidad */
 .colchon-medidor {
   display: flex;
   align-items: baseline;
@@ -697,38 +712,32 @@ body {
 }
 
 .colchon-numero {
-  font-size: 2.25rem;
-  font-weight: 800;
-  color: var(--color-primario-oscuro);
+  font-size: 2.35rem;
+  font-weight: 700;
+  color: var(--color-primario-texto);
   line-height: 1;
 }
 
 .colchon-etiqueta {
-  font-size: 1.1rem;
+  font-size: 1.15rem;
   font-weight: 600;
   color: var(--color-texto-secundario);
+  font-family: var(--fuente-cursiva);
 }
 
-
-/* ==========================================================================
-   Vista en celular (hasta 640px): las tablas se muestran como tarjetas,
-   una por movimiento, y los controles crecen para tocarlos con el dedo.
-   ========================================================================== */
-@media (max-width: 640px) {
+/* Estilos de respuesta móvil para tablas */
+@media (max-width: 680px) {
   .tabla-contenedor {
     overflow-x: visible;
     border: none;
     background-color: transparent;
   }
 
-  .tabla-accesible,
-  .tabla-accesible tbody,
-  .tabla-accesible tr {
+  .tabla-accesible {
     display: block;
     width: 100%;
   }
 
-  /* El encabezado se oculta a la vista pero sigue disponible para lectores de pantalla */
   .tabla-accesible thead {
     position: absolute;
     width: 1px;
@@ -738,7 +747,8 @@ body {
     white-space: nowrap;
   }
 
-  .tabla-accesible tr {
+  .tabla-accesible tbody tr {
+    display: block;
     border: 1px solid var(--color-borde);
     border-radius: var(--radio-md);
     background-color: var(--color-superficie);
@@ -746,8 +756,8 @@ body {
     margin-bottom: 0.85rem;
   }
 
-  .tabla-accesible tr.fila-pendiente {
-    background-color: #fffbeb;
+  .tabla-accesible tbody tr.fila-pendiente {
+    background-color: var(--color-alerta-fondo);
     border-color: var(--color-alerta-solido);
   }
 
@@ -758,44 +768,22 @@ body {
     align-items: center;
     width: 100% !important;
     padding: 0.45rem 0;
-    border-bottom: 1px solid #e2e8f0;
+    border-bottom: 1px solid var(--color-borde);
     text-align: left !important;
     background-color: transparent !important;
     overflow-wrap: anywhere;
   }
 
-  .tabla-accesible tr td:last-child {
+  .tabla-accesible td:last-child {
     border-bottom: none;
   }
 
-  /* Nombre de la columna a la izquierda de cada dato */
   .tabla-accesible td::before {
     content: attr(data-label);
-    grid-column: 1;
-    grid-row: 1 / span 3;
-    font-size: 0.8rem;
     font-weight: 700;
     color: var(--color-texto-mutado);
-  }
-
-  .tabla-accesible td > * {
-    grid-column: 2;
-    min-width: 0;
-  }
-
-  /* Zona de toque de al menos 44px */
-  .btn,
-  .btn-sm,
-  .campo-control,
-  .campo-select,
-  .nav-enlace,
-  .tabla-accesible td button {
-    min-height: 44px;
-  }
-
-  .tabla-accesible td .campo-control,
-  .tabla-accesible td .campo-select {
-    font-size: 1rem !important;
-    padding: 0.5rem 0.65rem !important;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    font-family: var(--fuente-cursiva);
   }
 }
